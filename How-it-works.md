@@ -48,3 +48,19 @@ While processing a request, Cache-Only should perform the following steps.
 7. Return the single response
 
 As you can see, this will both handle partitioning and caching on your behalf, your service implementation can focus on what it needs to solve with the data.
+
+### Cache refresh strategies
+
+Cache-Only leans on these implementations to make the cache use flexible and customizable for your use-case.
+
+The source code can be found [here](https://github.com/nagyesta/cache-only/blob/main/src/main/java/com/github/nagyesta/cacheonly/core/CacheRefreshStrategy.java) in case needed, but the following table will give a quick summary to let you choose.
+
+| Name          | Description |
+| ------------- | ----------- |
+| CACHE_ONLY    | Only calls the origin service when explicit cache refresh is performed. The items not found in cache will be simply skipped. |
+| OPTIMISTIC    | Only calls the batch service for entities when they weren't found in the cache. |
+| OPPORTUNISTIC | Calls the batch service with the maximum amount of request items when we must call the service anyway in order to refresh some additional items on top of the missed ones. |
+| PESSIMISTIC   | If any of the items were not found in the cache, it won't even try the rest of the cached items and will call the origin service for all of the items. This can reduce the overhead spent on caching when we know cache miss occurrences are likely signaling a larger number of items missing. |
+| NEVER_CACHE  | Never uses cache for read or write. Useful when you want to use only the request partitioning and response merging functionality. |
+    
+    
