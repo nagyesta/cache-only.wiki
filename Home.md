@@ -1,3 +1,12 @@
 ![Cache-Only](https://raw.githubusercontent.com/nagyesta/cache-only/main/.github/assets/CacheOnly_small.png)
 
 Welcome to the Cache-Only wiki!
+
+## Quick start topics
+
+* [How it works?](https://github.com/nagyesta/cache-only/wiki/How-it-works)
+* [Configuring our repository for your build system](https://github.com/nagyesta/cache-only/wiki/Configuring-our-repository-for-your-build-system)
+
+## Examples
+
+* [Parcel tracker](https://github.com/nagyesta/cache-only/wiki/Example:-Parcel-tracker)
