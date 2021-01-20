@@ -10,3 +10,4 @@ Welcome to the Cache-Only wiki!
 ## Examples
 
 * [Parcel tracker](https://github.com/nagyesta/cache-only/wiki/Example:-Parcel-tracker)
+* [Stock quotes](https://github.com/nagyesta/cache-only/wiki/Example:-Stock-quotes)
