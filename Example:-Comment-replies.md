@@ -8,10 +8,12 @@ To illustrate how the comment threads would look like, please refer to the follo
 
 `J. Kidding` wrote: First!
 > `K. Bye` replied: Second!
+
 > `J. Kidding` replied: Almost!
 
 `S. Serious` wrote: Great article, thank you!
 
 `O. Pen` wrote: Do you have an example project?
 > `O. Pen` replied: Please ignore me, just found it on my own.
+
 > `S. Serious` replied: I am looking for one too, could you send a link?
