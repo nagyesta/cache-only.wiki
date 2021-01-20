@@ -6,6 +6,7 @@ Welcome to the Cache-Only wiki!
 
 * [How it works?](https://github.com/nagyesta/cache-only/wiki/How-it-works)
 * [Configuring our repository for your build system](https://github.com/nagyesta/cache-only/wiki/Configuring-our-repository-for-your-build-system)
+* [Integration steps](https://github.com/nagyesta/cache-only/wiki/Integration-steps)
 
 ## Examples
 
