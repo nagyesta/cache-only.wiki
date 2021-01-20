@@ -11,3 +11,4 @@ Welcome to the Cache-Only wiki!
 
 * [Parcel tracker](https://github.com/nagyesta/cache-only/wiki/Example:-Parcel-tracker)
 * [Stock quotes](https://github.com/nagyesta/cache-only/wiki/Example:-Stock-quotes)
+* [Comment replies](https://github.com/nagyesta/cache-only/wiki/Example:-Comment-replies)
