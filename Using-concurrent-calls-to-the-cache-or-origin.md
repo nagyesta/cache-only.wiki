@@ -6,3 +6,9 @@ These are augmenting their sync counterparts using the methods of [ConcurrentOpe
 the timeout you wish to use and the `ForkJoinPool` that will allow convenient parallel calls to the cache or origin.
 
 It is strongly recommended to use sensible timeouts and pool configuration as a wrong settings can cause bottlenecks.
+
+After setting up these, the only additional step you need to take is to create your template from the
+[ConcurrentCacheServiceTemplate](https://github.com/nagyesta/cache-only/blob/main/src/main/java/com/github/nagyesta/cacheonly/core/conurrent/ConcurrentCacheServiceTemplate.java) 
+class instead of the default implementation.
+
+You can find a complete example in the [Parcel tracker](https://github.com/nagyesta/cache-only/wiki/Example:-Parcel-tracker) example.
