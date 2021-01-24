@@ -6,9 +6,9 @@ The request in this case is only a collection of Strings (parcel Ids) while the 
 
 Please find the example code [here](https://github.com/nagyesta/cache-only/tree/main/src/test/java/com/github/nagyesta/cacheonly/example/parcel) and consider the following notes as hints:
 
-* This is the origin service method we want to cache: [ParcelService#lookup(List)](https://github.com/nagyesta/cache-only/blob/v1.0.0/src/test/java/com/github/nagyesta/cacheonly/example/parcel/raw/ParcelService.java#L15)
+* This is the origin service method we want to cache: [ParcelService#lookup(List)](https://github.com/nagyesta/cache-only/blob/main/src/test/java/com/github/nagyesta/cacheonly/example/parcel/raw/ParcelService.java)
 * These are the transformers
-   * for the requests: [ParcelBatchRequestTransformer](https://github.com/nagyesta/cache-only/blob/v1.0.0/src/test/java/com/github/nagyesta/cacheonly/example/parcel/transform/ParcelBatchRequestTransformer.java)
-   * for the response: [ParcelBatchResponseTransformer](https://github.com/nagyesta/cache-only/blob/v1.0.0/src/test/java/com/github/nagyesta/cacheonly/example/parcel/transform/ParcelBatchResponseTransformer.java)
+   * for the requests: [ParcelBatchRequestTransformer](https://github.com/nagyesta/cache-only/blob/main/src/test/java/com/github/nagyesta/cacheonly/example/parcel/transform/ParcelBatchRequestTransformer.java)
+   * for the response: [ParcelBatchResponseTransformer](https://github.com/nagyesta/cache-only/blob/main/src/test/java/com/github/nagyesta/cacheonly/example/parcel/transform/ParcelBatchResponseTransformer.java)
 * The caching is turned off for this test case, therefore the related class is more or less useless
-* The configuration of the batch caller (calling the origin service) is defined by [ParcelBatchServiceCaller](https://github.com/nagyesta/cache-only/blob/v1.0.0/src/test/java/com/github/nagyesta/cacheonly/example/parcel/raw/ParcelBatchServiceCaller.java)
+* The configuration of the batch caller (calling the origin service) is defined by [ParcelBatchServiceCaller](https://github.com/nagyesta/cache-only/blob/main/src/test/java/com/github/nagyesta/cacheonly/example/parcel/raw/ParcelBatchServiceCaller.java)
