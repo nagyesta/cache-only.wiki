@@ -8,6 +8,7 @@ Welcome to the Cache-Only wiki!
 * [Configuring our repository for your build system](https://github.com/nagyesta/cache-only/wiki/Configuring-our-repository-for-your-build-system)
 * [Integration steps](https://github.com/nagyesta/cache-only/wiki/Integration-steps)
 * [Using concurrent calls to the cache or origin](https://github.com/nagyesta/cache-only/wiki/Using-concurrent-calls-to-the-cache-or-origin)
+* [Getting operational metrics](https://github.com/nagyesta/cache-only/wiki/Getting-operational-metrics)
 
 ## Examples
 
