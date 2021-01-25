@@ -11,3 +11,5 @@ Having more insights about how your service behaves and what happens with your r
 | partitionsCreated   | Counts the number of partitions created for calling the origin service.           |
 | partitionsFailed    | Counts the number of partitions resulting in failure when calling the origin.     |
 | partitionsSucceeded | Counts the number of partitions resulting in success when calling the origin.     |
+
+After creating your metric collector, simply set it as the value of the `metricsCollector` property of your template.
