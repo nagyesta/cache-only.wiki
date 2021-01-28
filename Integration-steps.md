@@ -61,6 +61,9 @@ This interface is the piece which will be calling the origin service using each 
     B mergeToBatchRequest(Map<I, P> requestMap);
 ```
 
+Since `v1.2.0` there are a number of generic request transformers at your disposal. Please find them
+[here](https://github.com/nagyesta/cache-only/tree/main/src/main/java/com/github/nagyesta/cacheonly/transform/common)
+
 ### BatchResponseTransformer
 
 [BatchResponseTransformer](https://github.com/nagyesta/cache-only/blob/v1.0.0/src/main/java/com/github/nagyesta/cacheonly/transform/BatchResponseTransformer.java) is providing the same functionality for the reponses using these methods:
@@ -84,6 +87,9 @@ This interface is the piece which will be calling the origin service using each 
      */
     B mergeToBatchResponse(Map<I, P> entityMap);
 ```
+
+Since `v1.2.0` Cache-Only ships with some generic response transformers. Please find them
+[here](https://github.com/nagyesta/cache-only/tree/main/src/main/java/com/github/nagyesta/cacheonly/transform/common)
 
 ### PartialCacheSupport
 
