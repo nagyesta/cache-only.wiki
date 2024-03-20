@@ -19,5 +19,5 @@ Welcome to the Cache-Only wiki!
 ## Presentations
 
 * 2021 February, Z-Nights @ EPAM
-   * [Event page and presentation](https://community-z.com/events/z-nights_feb2021/talks/8116)
+   * [Event page and presentation](https://wearecommunity.io/events/z-nights_feb2021/talks/8116)
    * [Video on Youtube](https://www.youtube.com/watch?v=BsXYWn2jRAI)
